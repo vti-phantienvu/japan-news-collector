@@ -1,0 +1,21 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(chmod:*)",
+      "Bash(npm install)",
+      "Bash(cp:*)",
+      "Bash(docker run:*)",
+      "Bash(brew services start:*)",
+      "Bash(redis-server:*)",
+      "Bash(npm start)",
+      "Bash(curl:*)",
+      "Bash(pkill:*)",
+      "Bash(node:*)",
+      "Bash(rm:*)",
+      "Bash(touch:*)",
+      "Bash(RAILWAY_SMART_MODE=true node -e \"\nconst SmartScheduler = require(''./src/services/SmartScheduler'');\nconst TrendCollectionService = require(''./src/services/TrendCollectionService'');\nconst GoogleChatService = require(''./src/services/GoogleChatService'');\n\nconst trendService = new TrendCollectionService();\nconst chatService = new GoogleChatService();\nconst scheduler = new SmartScheduler(trendService, chatService);\n\nconsole.log(''🧠 Testing Smart Scheduler...'');\nscheduler.checkImmediateRun();\nsetTimeout(() => {\n  console.log(''✅ Smart Scheduler test completed'');\n  process.exit(0);\n}, 3000);\n\")"
+    ],
+    "deny": [],
+    "defaultMode": "acceptEdits"
+  }
+}
